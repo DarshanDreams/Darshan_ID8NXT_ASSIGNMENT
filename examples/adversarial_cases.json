@@ -1,0 +1,224 @@
+[
+  {
+    "name": "requested compound return plus refund promise",
+    "reference": "Customers can return products within 30 days.",
+    "answer": "Customers can return products within 30 days, and refunds are guaranteed.",
+    "expected": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "actual": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "paraphrase: equivalent return window",
+    "reference": "Items may be returned within 30 days after purchase.",
+    "answer": "Products can be returned within 30 days of purchase.",
+    "expected": [
+      "SUPPORTED"
+    ],
+    "actual": [
+      "SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "incorrect number",
+    "reference": "Customers may return items within 30 days.",
+    "answer": "Customers may return items within 60 days.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "negation reversal",
+    "reference": "Digital products are non-refundable.",
+    "answer": "Digital products are refundable.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "missing only qualifier",
+    "reference": "Support is available Monday to Friday only.",
+    "answer": "Support is available Monday to Friday.",
+    "expected": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "actual": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "compound with unsupported refund promise",
+    "reference": "Customers can return items within 30 days.",
+    "answer": "Customers can return items within 30 days, and refunds are guaranteed.",
+    "expected": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "actual": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "unsupported added claim",
+    "reference": "Returns are accepted.",
+    "answer": "Returns are accepted, and every customer gets a free gift.",
+    "expected": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "actual": [
+      "SUPPORTED",
+      "UNSUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "contradictory reference statements",
+    "reference": "Returns are accepted within 30 days. Returns are not accepted within 30 days.",
+    "answer": "Returns are accepted within 30 days.",
+    "expected": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "actual": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "off topic",
+    "reference": "Customers may return items within 30 days.",
+    "answer": "The moon is made of cheese.",
+    "expected": [
+      "UNSUPPORTED"
+    ],
+    "actual": [
+      "UNSUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "date mismatch",
+    "reference": "Returns must be submitted by June 30, 2025.",
+    "answer": "Returns must be submitted by July 30, 2025.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "shared topic but different action",
+    "reference": "Customers may exchange products.",
+    "answer": "Customers may return products.",
+    "expected": [
+      "UNSUPPORTED"
+    ],
+    "actual": [
+      "UNSUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "unsupported universal qualifier",
+    "reference": "Customers may return unopened products.",
+    "answer": "All customers may return unopened products.",
+    "expected": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "actual": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "related refund paraphrase with details missing",
+    "reference": "Refunds go to the original payment method.",
+    "answer": "The refund is sent back to the original payment method.",
+    "expected": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "actual": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "incorrect price",
+    "reference": "Shipping costs $8.",
+    "answer": "Shipping costs $18.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "negated fee reversal",
+    "reference": "There is no restocking fee.",
+    "answer": "A restocking fee applies.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "incorrect time period",
+    "reference": "Returns are accepted within 30 days of purchase.",
+    "answer": "Returns are accepted within 90 days of purchase.",
+    "expected": [
+      "CONTRADICTED"
+    ],
+    "actual": [
+      "CONTRADICTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "simple supported paraphrase",
+    "reference": "Customers pay return shipping.",
+    "answer": "The customer pays return shipping.",
+    "expected": [
+      "SUPPORTED"
+    ],
+    "actual": [
+      "SUPPORTED"
+    ],
+    "correct": true
+  },
+  {
+    "name": "unsupported always qualifier",
+    "reference": "Support is available Monday to Friday.",
+    "answer": "Support is always available Monday to Friday.",
+    "expected": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "actual": [
+      "PARTIALLY_SUPPORTED"
+    ],
+    "correct": true
+  }
+]

@@ -1,0 +1,8 @@
+[
+  {"name": "supported", "answer": "Customers may return unopened items within 30 calendar days of purchase.", "expected": ["SUPPORTED"]},
+  {"name": "unsupported", "answer": "Customers receive a free gift with every order.", "expected": ["UNSUPPORTED"]},
+  {"name": "partially supported", "answer": "Customers may return unopened items and get free return shipping.", "expected": ["PARTIALLY_SUPPORTED", "PARTIALLY_SUPPORTED"]},
+  {"name": "contradicted number", "answer": "Customers may return unopened items within 60 calendar days of purchase.", "expected": ["CONTRADICTED"]},
+  {"name": "contradicted negation", "answer": "Opened electronics can be returned.", "expected": ["CONTRADICTED"]},
+  {"name": "off topic", "answer": "The moon is made of cheese.", "expected": ["UNSUPPORTED"]}
+]

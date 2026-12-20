@@ -1,0 +1,3 @@
+# Python 3.10+; runtime checker uses only the standard library.
+pytest>=7.0
+streamlit>=1.35
