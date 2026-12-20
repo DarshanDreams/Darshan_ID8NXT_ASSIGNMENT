@@ -37,6 +37,13 @@ The CLI accepts reference and answer text files and can emit JSON with `--json`.
 
 The authored examples cover supported, unsupported, partially supported, contradicted, and off-topic claims. The test suite also exercises multiple claims, empty inputs, evidence selection, qualifier and unit mismatches, and adversarial examples.
 
+## Verification
+
+- Pytest suite: **16 passed**.
+- Adversarial scenarios: **18/18 expected verdicts matched**.
+- CLI example: executed successfully; the 60-day claim was identified as contradicted by the 30-day policy.
+- Streamlit: launched locally; the health endpoint returned **HTTP 200**.
+
 ## Implementation
 
 - `checker/claim_extractor.py` splits answer text into sentence-level claims and simple clauses.
